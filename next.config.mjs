@@ -20,6 +20,23 @@ const PAGE_MAP = {
   "/starting-a-business-in-kentucky-a-step-by-step-guide": "/locations/kentucky",
   "/tax-saving-tips-from-a-cpa": "/resources/year-end-tax-moves-before-december-31",
   "/year-end-tax-preparation-checklist": "/resources/year-end-tax-moves-before-december-31",
+  // Pages the Internet Archive has from the old site, plus the plain names people link to.
+  "/about": "/about",
+  "/services": "/services",
+  "/faq": "/faq",
+  "/faqs": "/faq",
+  "/clients": "/results",
+  "/blog-grid": "/resources",
+  "/tax-services": "/services",
+  "/tax-planning": "/services/tax-strategy",
+  "/professional-tax-preparation-small-business": "/services",
+  "/consulting": "/services/business-advisory-forecasting",
+  "/full-service-accounting-for-small-businesses": "/services/bookkeeping-advisory",
+  "/accounting-services-for-business-growth": "/services/bookkeeping-advisory",
+  "/why-you-should-use-a-cpa-for-bookkeeping": "/services/bookkeeping-advisory",
+  "/irs-tax-forms-publications": "/tools/irs-forms",
+  "/tax-due-dates": "/tools/tax-deadlines",
+  "/2024-tax-rates-deductions-social-security": "/tools/tax-rates",
 };
 
 /** @type {import('next').NextConfig} */
